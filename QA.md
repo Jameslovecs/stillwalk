@@ -22,6 +22,10 @@ Completed in the Codex in-app browser against the local release candidate:
 
 The portrait, long, and 4K fixtures are local derivatives of the bundled CC0 sample. Test exports and private media are not committed.
 
+## Publication verification
+
+The Sites deployment reported success at the public HTTPS URL. An unauthenticated HTTP request returned 200 with the actual application HTML, without a sign-in redirect. The source repository is public under Jameslovecs/stillwalk.
+
 ## Verification limits
 
 This is browser-level testing, not a physical mobile device certification. Native Safari, Firefox, Android, HEVC, HDR, extremely variable-frame-rate files, and every high-memory scenario have not been exhaustively tested. Optional blending remains beta. Quality rankings are heuristic; users can choose their own moment.

@@ -76,7 +76,7 @@ Blending estimates translation on a small luminance image, rejects bad global ma
 
 - Videos are loaded using object URLs and processed in browser memory. They are not sent to a server.
 - No API credentials, analytics, advertising, cookies, local storage, or user accounts are used by the app.
-- Fonts and demo media are served from the same origin. The host can receive normal HTTP request metadata.
+- Fonts and demo media are served from the same origin. The host can receive normal HTTP request metadata and may set its own security cookies.
 - Starting over clears the session; closing/reloading the tab loses edits. Download photos you want to keep.
 - Exported images contain only the re-encoded canvas pixels; source location metadata is not copied.
 - `.env*` files are ignored. Never commit tokens, user videos, deployment credentials, or private test media.
